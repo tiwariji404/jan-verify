@@ -1,0 +1,45 @@
+{
+  "home": {
+    "title": "जन-सत्यापन",
+    "nearbyProjects": "आस-पास के प्रोजेक्ट",
+    "searchPlaceholder": "प्रोजेक्ट या स्थान खोजें...",
+    "viewAll": "सभी देखें"
+  },
+  "project": {
+    "details": "प्रोजेक्ट विवरण",
+    "verifyProject": "प्रोजेक्ट सत्यापित करें",
+    "before": "पहले",
+    "during": "दौरान",
+    "after": "बाद में",
+    "verificationIndicator": "सत्यापन संकेतक",
+    "attention": "ध्यान का स्तर",
+    "lowAttention": "कम ध्यान",
+    "mediumAttention": "मध्यम ध्यान",
+    "highAttention": "अधिक ध्यान"
+  },
+  "verify": {
+    "uploadEvidence": "सबूत अपलोड करें",
+    "submitting": "प्रक्रिया जारी है...",
+    "aiSignal": "सत्यापन संकेत (AI)",
+    "possibleMismatch": "संभावित विसंगति का पता चला",
+    "confidence": "विश्वास दर",
+    "automatedWarning": "यह एक स्वचालित संकेत है और सरकार का अंतिम निर्णय नहीं है।",
+    "submit": "सत्यापन जमा करें"
+  },
+  "profile": {
+    "title": "प्रोफ़ाइल",
+    "language": "भाषा",
+    "notifications": "सूचनाएं",
+    "locationPermission": "स्थान अनुमति",
+    "privacy": "गोपनीयता",
+    "help": "मदद",
+    "about": "JAN-VERIFY के बारे में",
+    "logout": "लॉग आउट",
+    "accountCreated": "खाता विवरण"
+  },
+  "errors": {
+    "aiUnavailable": "AI विश्लेषण वर्तमान में अनुपलब्ध है। आपका सबूत अभी भी समीक्षा के लिए जमा कर दिया गया है।",
+    "networkError": "इंटरनेट कनेक्शन नहीं है। कृपया अपना नेटवर्क जांचें।",
+    "default": "एक त्रुटि हुई। कृपया पुन: प्रयास करें।"
+  }
+}

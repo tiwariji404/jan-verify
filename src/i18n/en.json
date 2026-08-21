@@ -1,0 +1,45 @@
+{
+  "home": {
+    "title": "Jan Verify",
+    "nearbyProjects": "Nearby Projects",
+    "searchPlaceholder": "Search projects, location...",
+    "viewAll": "View All"
+  },
+  "project": {
+    "details": "Project Details",
+    "verifyProject": "Verify Project",
+    "before": "Before",
+    "during": "During",
+    "after": "After",
+    "verificationIndicator": "Verification Indicator",
+    "attention": "Attention Level",
+    "lowAttention": "Low Attention",
+    "mediumAttention": "Medium Attention",
+    "highAttention": "High Attention"
+  },
+  "verify": {
+    "uploadEvidence": "Upload Evidence",
+    "submitting": "Processing...",
+    "aiSignal": "AI Evidence Signal",
+    "possibleMismatch": "Possible mismatch detected",
+    "confidence": "Confidence",
+    "automatedWarning": "This is an automated signal and does not represent a final government decision.",
+    "submit": "Submit Verification"
+  },
+  "profile": {
+    "title": "Profile",
+    "language": "Language",
+    "notifications": "Notifications",
+    "locationPermission": "Location Permission",
+    "privacy": "Privacy",
+    "help": "Help",
+    "about": "About JAN-VERIFY",
+    "logout": "Logout",
+    "accountCreated": "Account Details"
+  },
+  "errors": {
+    "aiUnavailable": "AI analysis is currently unavailable. Your evidence has still been submitted for review.",
+    "networkError": "No internet connection. Please check your network.",
+    "default": "An error occurred. Please try again."
+  }
+}
